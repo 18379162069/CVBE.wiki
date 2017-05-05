@@ -1,1 +1,1 @@
-Welcome to the CVBE wiki!
+- [CV数据库设计](CV数据库设计)
