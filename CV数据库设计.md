@@ -100,8 +100,8 @@ created_on | timestamp | / | true | 创建时间。 yyyyMMddHHmmss
 
 | 属性 | 数据类型 | 长度 | 约束 | 备注说明 |
 |:----|:--------:|-----:|:----:|:--------------|
-| _id | int | / | PK |主键 |
-| admin_id | int | / | FK |主键 |
+| id | int | / | PK |主键 |
+| user_id | int | / | FK |主键 |
 | basic_info | jsonb | / | NOT NULL |基本信息非必填、一部分跟个人基本信息相关的附加信息|
 | cv_items | jsonb | / | NOT NULL | 社团、获奖、技能、附件简历（是否展示和非必填） |
 | add_quiz | jsonb | / | NOT NULL |附加信息（是否展示和非必填）|
