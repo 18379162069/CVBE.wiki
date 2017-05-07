@@ -58,13 +58,13 @@
 
  属性 | 数据类型 | 长度 | 必填 | 备注说明    
 :--|:--|:--|:--|:--   
-id|uuid|/|PK|学生个人信息唯一ID   
+id|uuid|/|PK|用户个人信息唯一ID   
 pwd|varchar|100|true|用户登录密码 MD5加密   
 real_name|varchar|20|false|学生真实姓名  
-email|varchar|40|true|学生邮箱   
-mobile|varchar|20|true|学生手机号码  
-islocked|bool|2|true|学生状态 禁用 t 正常 f   
-source|varchar|20|true|学生来源 枚举方式   
+email|varchar|40|true|用户邮箱   
+mobile|varchar|20|true|用户手机号码  
+islocked|bool|2|true|用户状态 禁用 t 正常 f   
+source|varchar|20|true|用户来源 枚举方式   
 created_on | timestamp | / | true | 创建时间。    
 updated_on | timestamp | / | true | 更新时间。  
 
@@ -100,7 +100,7 @@ created_on | timestamp | / | true | 创建时间。 yyyyMMddHHmmss
 
 | 属性 | 数据类型 | 长度 | 约束 | 备注说明 |
 |:----|:--------:|-----:|:----:|:--------------|
-| rec_id | uuid | / | PK |企业唯一标识 |
+| id | int | / | PK |主键 |
 | basic_info | jsonb | / | NOT NULL |基本信息非必填、一部分跟个人基本信息相关的附加信息|
 | cv_items | jsonb | / | NOT NULL | 社团、获奖、技能、附件简历（是否展示和非必填） |
 | add_quiz | jsonb | / | NOT NULL |附加信息（是否展示和非必填）|
